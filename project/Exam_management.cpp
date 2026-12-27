@@ -177,9 +177,9 @@ int selectSection(string roleTitle) {
     cout << "====================================================\n";
     cout << "  " << roleTitle << " - SELECT SECTION\n";
     cout << "====================================================\n";
-    cout << "  [1] Section A (Max 42 Students)\n";
-    cout << "  [2] Section B (Max 42 Students)\n";
-    cout << "  [3] Section C (Max 42 Students)\n";
+    cout << "  [1] Section A \n";
+    cout << "  [2] Section B \n";
+    cout << "  [3] Section C \n";
     cout << "  [0] Back\n";
     cout << "----------------------------------------------------\n";
     return getValidChoice(0, 3) - 1;
